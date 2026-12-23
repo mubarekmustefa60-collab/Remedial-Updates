@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Remedial Matrix – Download</title>
+<meta name="description" content="Remedial Matrix Android app download page. የ Remedial ፈተና ጥያቄዎች ከማብራሪያ ጋር።">
+<meta name="theme-color" content="#121030">
+<style>
+:root{
+  --bg:#f4f3ff; --card:#ffffff; --text:#1b1840; --muted:#5c5a82; --line:#e1def7;
+  --primary:#5b4fe9; --accent:#ffb300; --ok:#1faa59; --warn-bg:#fff4d6; --warn-text:#6b4a00;
+  --shadow:0 6px 24px rgba(40,30,120,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121030; --card:#1d1a4a; --text:#f3f2ff; --muted:#b9b6e0; --line:#34308a;
+    --primary:#7d72ff; --accent:#ffc107; --ok:#2ecc71; --warn-bg:#3b3010; --warn-text:#ffe08a;
+    --shadow:0 6px 24px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Ethiopic","Abyssinica SIL",Nyala,sans-serif;
+  line-height:1.55; padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.wrap{max-width:640px;margin:0 auto;padding:16px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:4px 0 12px}
+.brand{font-weight:700;color:var(--muted);font-size:14px}
+.lang{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;min-height:40px}
+.hero{background:var(--card);border-radius:24px;padding:20px;box-shadow:var(--shadow)}
+.head{display:flex;gap:16px;align-items:center}
+.icon{position:relative;width:88px;height:88px;border-radius:22px;flex:none;overflow:hidden;
+  background:linear-gradient(135deg,#5b4fe9,#2a1a5e);display:flex;align-items:center;justify-content:center;color:#ffc107;font-size:44px;font-weight:800}
+.icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+h1{font-size:24px;line-height:1.2;margin:0 0 4px}
+.dev{color:var(--primary);font-weight:600;font-size:14px}
+.tag{display:inline-block;margin-top:6px;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:18px 0 14px;text-align:center}
+.stat{padding:8px 2px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:15px}
+.stat span{font-size:11.5px;color:var(--muted)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;border:0;border-radius:16px;
+  background:var(--ok);color:#fff;font-size:18px;font-weight:700;text-decoration:none;cursor:pointer;padding:12px 16px}
+.btn:active{transform:scale(.99)}
+.btn.secondary{background:transparent;color:var(--primary);border:2px solid var(--primary);min-height:48px;font-size:15px;margin-top:10px}
+.small{font-size:12.5px;color:var(--muted);text-align:center;margin:10px 0 0}
+.notice{display:none;background:var(--warn-bg);color:var(--warn-text);border-radius:14px;padding:12px 14px;margin:12px 0;font-size:14px}
+.notice.show{display:block}
+h2{font-size:19px;margin:28px 0 12px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border-radius:16px;padding:14px 14px 14px 62px;margin:0 0 10px;position:relative;box-shadow:var(--shadow);font-size:15px}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:36px;height:36px;border-radius:50%;
+  background:var(--primary);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps code{background:var(--bg);padding:1px 6px;border-radius:6px;font-size:13px;word-break:break-all}
+details{background:var(--card);border-radius:14px;margin:0 0 8px;box-shadow:var(--shadow)}
+summary{cursor:pointer;padding:14px;font-weight:600;font-size:15px;list-style:none;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";float:right;color:var(--primary)}
+details[open] summary::after{content:"－"}
+details div{padding:0 14px 14px;font-size:14.5px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.col{background:var(--card);border-radius:16px;padding:14px;box-shadow:var(--shadow);font-size:14px}
+.col h3{margin:0 0 8px;font-size:15px}
+.col ul{margin:0;padding-left:18px}
+.col.vip h3{color:var(--accent)}
+.shots{display:none;gap:10px;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+.shots.show{display:flex}
+.shots img{height:360px;border-radius:14px;border:1px solid var(--line);flex:none}
+.contact{display:flex;flex-wrap:wrap;gap:10px}
+.contact a{flex:1 1 140px;text-align:center;text-decoration:none;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:12px;font-weight:600;font-size:14px;min-height:48px;display:flex;align-items:center;justify-content:center}
+footer{margin:28px 0 16px;color:var(--muted);font-size:12.5px;text-align:center}
+@media (max-width:420px){.cols{grid-template-columns:1fr}.stat b{font-size:14px}}
+@media (prefers-reduced-motion: no-preference){.btn{transition:transform .1s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">Remedial Matrix</div>
+    <button class="lang" id="langBtn" type="button" aria-label="Change language">EN</button>
+  </div>
+
+  <noscript><div class="notice show">JavaScript is off. You can still download with the button below.</div></noscript>
+
+  <section class="hero">
+    <div class="head">
+      <div class="icon"><span>R</span><img src="logo.png" alt="" onerror="this.remove()"></div>
+      <div>
+        <h1>Remedial Matrix</h1>
+        <div class="dev">Remedial Matrix Academy</div>
+        <span class="tag" data-i="tag">Android • ትምህርት</span>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b id="sVer">—</b><span data-i="ver">ስሪት</span></div>
+      <div class="stat"><b id="sSize">—</b><span data-i="size">መጠን</span></div>
+      <div class="stat"><b id="sDl">—</b><span data-i="dl">ውርዶች</span></div>
+      <div class="stat"><b id="sDate">—</b><span data-i="date">የተዘመነ</span></div>
+    </div>
+
+    <div class="notice" id="iosNotice" data-i="ios">📱 ይህ app ለ Android ብቻ ነው። iPhone ላይ አይሰራም፤ ለ iPhone ድረ ገጽ በቅርቡ ይመጣል።</div>
+    <div class="notice" id="deskNotice" data-i="desk">💻 ይህን ገጽ በ Android ስልክዎ ይክፈቱ፤ ከዚያ ያውርዱ። (ኮምፒውተር ላይ ካወረዱ ፋይሉን ወደ ስልክዎ ማስተላለፍ ያስፈልጋል።)</div>
+
+    <a class="btn" id="dlBtn" href="https://github.com/mubarekmustefa60-collab/Remedial-Updates/releases/latest/download/Remedial_Matrix_Universal.apk" rel="noopener">
+      <span aria-hidden="true">⬇</span><span data-i="download">አውርድ (APK)</span>
+    </a>
+    <button class="btn secondary" id="copyBtn" type="button" data-i="copy">🔗 Link ቅዳ / አጋራ</button>
+    <p class="small" data-i="safe">ከ Play Store ውጭ የሚጫን app ስለሆነ ስልክዎ ማስጠንቀቂያ ሊያሳይ ይችላል። ከታች ያሉትን ደረጃዎች ይከተሉ።</p>
+  </section>
+
+  <h2 data-i="howTitle">📲 እንዴት install ማድረግ ይቻላል</h2>
+  <ol class="steps">
+    <li data-i="s1">ከላይ ያለውን <b>አውርድ</b> ቁልፍ ይጫኑ። ብሮውዘሩ «ይህ ፋይል ጎጂ ሊሆን ይችላል» ካለ <b>Download anyway</b> (ወይም <b>Keep</b>) ይምረጡ።</li>
+    <li data-i="s2">ውርዱ ሲጨርስ ማሳወቂያውን ይንኩ፤ ወይም <b>Files → Downloads</b> ውስጥ <code>Remedial_Matrix_Universal.apk</code> ን ይንኩ።</li>
+    <li data-i="s3">«ከዚህ ምንጭ መጫን አልተፈቀደም» ካለ <b>Settings</b> ን ንክተው <b>Allow from this source</b> ን ያብሩ፤ ከዚያ ወደ ኋላ ተመልሰው ፋይሉን እንደገና ይንኩ።</li>
+    <li data-i="s4"><b>Install</b> ን ይጫኑ። Google Play Protect ማስጠንቀቂያ ካሳየ <b>More details → Install anyway</b> ይምረጡ።</li>
+    <li data-i="s5"><b>Open</b> ን ይጫኑና ተመዝግበው ይጀምሩ። ✅</li>
+  </ol>
+
+  <h2 data-i="trTitle">🛠 ችግር ካጋጠመዎት</h2>
+  <details><summary data-i="t1q">«App not installed» / መጫን አልተሳካም</summary>
+    <div data-i="t1a">የቆየ ስሪት ካለዎት መጀመሪያ አዲሱን በላዩ መጫን ይሞክሩ፤ ካልሆነ ብቻ የቆየውን ያስወግዱና እንደገና ይጫኑ። በስልክዎ በቂ ማከማቻ (storage) እንዳለ ያረጋግጡ።</div></details>
+  <details><summary data-i="t2q">«There was a problem parsing the package»</summary>
+    <div data-i="t2a">ፋይሉ ሙሉ ሳይወርድ ቀርቷል። ፋይሉን ሰርዘው በጥሩ ኢንተርኔት እንደገና ያውርዱ፤ በ Chrome ቢሆን ይሻላል።</div></details>
+  <details><summary data-i="t3q">Samsung ስልክ ላይ መጫን ይከለከላል</summary>
+    <div data-i="t3a">የ <b>Auto Blocker</b> አማራጭ ከተከፈተ ከውጭ መጫንን ይከለክላል። <b>Settings → Security and privacy → Auto Blocker</b> ውስጥ ያጥፉት፤ ከጫኑ በኋላ መልሰው ማብራት ይችላሉ።</div></details>
+  <details><summary data-i="t4q">ውርዱ አይጀምርም (Telegram / Facebook ውስጥ ሲከፈት)</summary>
+    <div data-i="t4a">በ app ውስጥ ያለው ውስጣዊ ብሮውዘር ማውረድን ሊከለክል ይችላል። ከላይ ባለው ሜኑ <b>Open in browser</b> (በ Chrome ክፈት) ይምረጡና እንደገና ይሞክሩ።</div></details>
+  <details><summary data-i="t5q">iPhone ላይ ይሰራል?</summary>
+    <div data-i="t5a">አይሰራም፤ ይህ ፋይል ለ Android ብቻ ነው። ለ iPhone የድረ ገጽ ስሪት በቅርቡ ይመጣል።</div></details>
+
+  <h2 data-i="shotsTitle">🖼 የ app ምስሎች</h2>
+  <div class="shots" id="shots"></div>
+
+  <h2 data-i="insideTitle">📚 በ app ውስጥ ምን አለ</h2>
+  <div class="cols">
+    <div class="col"><h3 data-i="free">🆓 ነጻ</h3>
+      <ul data-i-list="freeList">
+        <li>Model Exams (2017–2019) ከማብራሪያ ጋር</li>
+        <li>አንዳንድ Short Notes</li>
+        <li>Syllabus እና Study Schedule</li>
+      </ul></div>
+    <div class="col vip"><h3 data-i="vip">👑 VIP</h3>
+      <ul data-i-list="vipList">
+        <li>Remedial Exams (2015–2019)</li>
+        <li>Flashcards</li>
+        <li>VIP Short Notes እና PDFs</li>
+        <li>የ Telegram VIP ክላስ</li>
+      </ul></div>
+  </div>
+  <p class="small" data-i="vipHow">VIP ለመሆን በ app ውስጥ «VIP አባል ይሁኑ» ን ይጫኑና የክፍያ ደረጃዎቹን ይከተሉ፤ ወይም በ Telegram ያነጋግሩን።</p>
+
+  <h2 data-i="contactTitle">💬 ያግኙን</h2>
+  <div class="contact">
+    <a id="tg" href="#" rel="noopener">Telegram</a>
+    <a id="tt" href="#" rel="noopener">TikTok</a>
+    <a id="yt" href="#" rel="noopener">YouTube</a>
+  </div>
+
+  <footer data-i="foot">Remedial Matrix የመለማመጃ መሳሪያ ነው፤ ከብሔራዊ ፈተና ኤጀንሲ ጋር ኦፊሴላዊ ግንኙነት የለውም።</footer>
+</div>
+
+<script>
+/* ===== Settings: change only this block ===== */
+var CONFIG = {
+  owner: "mubarekmustefa60-collab",
+  repo: "Remedial-Updates",
+  apkName: "Remedial_Matrix_Universal.apk",
+  telegram: "remedial_matrix_support",   // TODO: verify this handle is correct
+  tiktok: "remedial.matrix.app",
+  youtube: "https://www.youtube.com/@Remedial_Matrix_2019"
+};
+/* ============================================ */
+
+var T = {
+  am: {
+    tag:"Android • ትምህርት", ver:"ስሪት", size:"መጠን", dl:"ውርዶች", date:"የተዘመነ",
+    download:"አውርድ (APK)", copy:"🔗 Link ቅዳ / አጋራ", copied:"✅ ተቀድቷል",
+    safe:"ከ Play Store ውጭ የሚጫን app ስለሆነ ስልክዎ ማስጠንቀቂያ ሊያሳይ ይችላል። ከታች ያሉትን ደረጃዎች ይከተሉ።",
+    ios:"📱 ይህ app ለ Android ብቻ ነው። iPhone ላይ አይሰራም፤ ለ iPhone ድረ ገጽ በቅርቡ ይመጣል።",
+    desk:"💻 ይህን ገጽ በ Android ስልክዎ ይክፈቱ፤ ከዚያ ያውርዱ። (ኮምፒውተር ላይ ካወረዱ ፋይሉን ወደ ስልክዎ ማስተላለፍ ያስፈልጋል።)",
+    howTitle:"📲 እንዴት install ማድረግ ይቻላል",
+    s1:"ከላይ ያለውን <b>አውርድ</b> ቁልፍ ይጫኑ። ብሮውዘሩ «ይህ ፋይል ጎጂ ሊሆን ይችላል» ካለ <b>Download anyway</b> (ወይም <b>Keep</b>) ይምረጡ።",
+    s2:"ውርዱ ሲጨርስ ማሳወቂያውን ይንኩ፤ ወይም <b>Files → Downloads</b> ውስጥ <code>Remedial_Matrix_Universal.apk</code> ን ይንኩ።",
+    s3:"«ከዚህ ምንጭ መጫን አልተፈቀደም» ካለ <b>Settings</b> ን ንክተው <b>Allow from this source</b> ን ያብሩ፤ ከዚያ ወደ ኋላ ተመልሰው ፋይሉን እንደገና ይንኩ።",
+    s4:"<b>Install</b> ን ይጫኑ። Google Play Protect ማስጠንቀቂያ ካሳየ <b>More details → Install anyway</b> ይምረጡ።",
+    s5:"<b>Open</b> ን ይጫኑና ተመዝግበው ይጀምሩ። ✅",
+    trTitle:"🛠 ችግር ካጋጠመዎት",
+    t1q:"«App not installed» / መጫን አልተሳካም",
+    t1a:"የቆየ ስሪት ካለዎት መጀመሪያ አዲሱን በላዩ መጫን ይሞክሩ፤ ካልሆነ ብቻ የቆየውን ያስወግዱና እንደገና ይጫኑ። በስልክዎ በቂ ማከማቻ (storage) እንዳለ ያረጋግጡ።",
+    t2q:"«There was a problem parsing the package»",
+    t2a:"ፋይሉ ሙሉ ሳይወርድ ቀርቷል። ፋይሉን ሰርዘው በጥሩ ኢንተርኔት እንደገና ያውርዱ፤ በ Chrome ቢሆን ይሻላል።",
+    t3q:"Samsung ስልክ ላይ መጫን ይከለከላል",
+    t3a:"የ <b>Auto Blocker</b> አማራጭ ከተከፈተ ከውጭ መጫንን ይከለክላል። <b>Settings → Security and privacy → Auto Blocker</b> ውስጥ ያጥፉት፤ ከጫኑ በኋላ መልሰው ማብራት ይችላሉ።",
+    t4q:"ውርዱ አይጀምርም (Telegram / Facebook ውስጥ ሲከፈት)",
+    t4a:"በ app ውስጥ ያለው ውስጣዊ ብሮውዘር ማውረድን ሊከለክል ይችላል። ከላይ ባለው ሜኑ <b>Open in browser</b> (በ Chrome ክፈት) ይምረጡና እንደገና ይሞክሩ።",
+    t5q:"iPhone ላይ ይሰራል?",
+    t5a:"አይሰራም፤ ይህ ፋይል ለ Android ብቻ ነው። ለ iPhone የድረ ገጽ ስሪት በቅርቡ ይመጣል።",
+    shotsTitle:"🖼 የ app ምስሎች", insideTitle:"📚 በ app ውስጥ ምን አለ",
+    free:"🆓 ነጻ", vip:"👑 VIP",
+    freeList:["Model Exams (2017–2019) ከማብራሪያ ጋር","አንዳንድ Short Notes","Syllabus እና Study Schedule"],
+    vipList:["Remedial Exams (2015–2019)","Flashcards","VIP Short Notes እና PDFs","የ Telegram VIP ክላስ"],
+    vipHow:"VIP ለመሆን በ app ውስጥ «VIP አባል ይሁኑ» ን ይጫኑና የክፍያ ደረጃዎቹን ይከተሉ፤ ወይም በ Telegram ያነጋግሩን።",
+    contactTitle:"💬 ያግኙን",
+    foot:"Remedial Matrix የመለማመጃ መሳሪያ ነው፤ ከብሔራዊ ፈተና ኤጀንሲ ጋር ኦፊሴላዊ ግንኙነት የለውም።"
+  },
+  en: {
+    tag:"Android • Education", ver:"Version", size:"Size", dl:"Downloads", date:"Updated",
+    download:"Download (APK)", copy:"🔗 Copy / share link", copied:"✅ Copied",
+    safe:"This app is installed outside the Play Store, so your phone may show a warning. Follow the steps below.",
+    ios:"📱 This app is for Android only and does not work on iPhone. A web version for iPhone is coming soon.",
+    desk:"💻 Open this page on your Android phone and download from there. (If you download on a computer, you must transfer the file to your phone.)",
+    howTitle:"📲 How to install",
+    s1:"Tap the <b>Download</b> button above. If the browser says the file may be harmful, choose <b>Download anyway</b> (or <b>Keep</b>).",
+    s2:"When it finishes, tap the notification, or open <b>Files → Downloads</b> and tap <code>Remedial_Matrix_Universal.apk</code>.",
+    s3:"If it says installing from this source is not allowed, tap <b>Settings</b>, turn on <b>Allow from this source</b>, go back and tap the file again.",
+    s4:"Tap <b>Install</b>. If Google Play Protect shows a warning, choose <b>More details → Install anyway</b>.",
+    s5:"Tap <b>Open</b>, register and start studying. ✅",
+    trTitle:"🛠 Having trouble?",
+    t1q:"“App not installed”",
+    t1a:"If you have an older version, try installing the new one over it first; only if that fails, uninstall the old one and install again. Also check that you have enough free storage.",
+    t2q:"“There was a problem parsing the package”",
+    t2a:"The file did not download completely. Delete it and download again on a good connection, preferably with Chrome.",
+    t3q:"Samsung blocks the installation",
+    t3a:"If <b>Auto Blocker</b> is on it blocks installs from outside the store. Turn it off in <b>Settings → Security and privacy → Auto Blocker</b>, and you can turn it back on after installing.",
+    t4q:"Download does not start (opened inside Telegram / Facebook)",
+    t4a:"The in-app browser may block downloads. Use the top menu and choose <b>Open in browser</b> (Chrome), then try again.",
+    t5q:"Does it work on iPhone?",
+    t5a:"No. This file is for Android only. A web version for iPhone is coming soon.",
+    shotsTitle:"🖼 Screenshots", insideTitle:"📚 What’s inside",
+    free:"🆓 Free", vip:"👑 VIP",
+    freeList:["Model Exams (2017–2019) with explanations","Some Short Notes","Syllabus and Study Schedule"],
+    vipList:["Remedial Exams (2015–2019)","Flashcards","VIP Short Notes and PDFs","Telegram VIP class"],
+    vipHow:"To become VIP, tap “VIP አባል ይሁኑ” inside the app and follow the payment steps, or contact us on Telegram.",
+    contactTitle:"💬 Contact us",
+    foot:"Remedial Matrix is a practice tool and has no official affiliation with the national examination agency."
+  }
+};
+
+var lang = "am";
+try { lang = localStorage.getItem("rm_lang") || "am"; } catch (e) {}
+
+function applyLang() {
+  var d = T[lang];
+  document.documentElement.lang = lang === "am" ? "am" : "en";
+  document.querySelectorAll("[data-i]").forEach(function (el) {
+    var k = el.getAttribute("data-i");
+    if (d[k] === undefined) return;
+    if (el.tagName === "SUMMARY" || el.tagName === "SPAN" || el.tagName === "H2" || el.tagName === "H3" || el.tagName === "BUTTON" || el.tagName === "FOOTER" || el.tagName === "P" || el.tagName === "DIV" || el.tagName === "LI") {
+      el.innerHTML = d[k];
+    }
+  });
+  ["freeList", "vipList"].forEach(function (k) {
+    var ul = document.querySelector('[data-i-list="' + k + '"]');
+    if (ul) ul.innerHTML = d[k].map(function (x) { return "<li>" + x + "</li>"; }).join("");
+  });
+  document.getElementById("langBtn").textContent = lang === "am" ? "EN" : "አማ";
+  var dl = document.getElementById("dlBtn").querySelector("[data-i]");
+  if (dl) dl.textContent = d.download;
+}
+document.getElementById("langBtn").addEventListener("click", function () {
+  lang = lang === "am" ? "en" : "am";
+  try { localStorage.setItem("rm_lang", lang); } catch (e) {}
+  applyLang();
+});
+
+/* Platform notices */
+var ua = navigator.userAgent || "";
+var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+var isAndroid = /Android/i.test(ua);
+if (isIOS) {
+  document.getElementById("iosNotice").classList.add("show");
+  document.getElementById("dlBtn").style.display = "none";
+} else if (!isAndroid) {
+  document.getElementById("deskNotice").classList.add("show");
+}
+
+/* Contact links */
+document.getElementById("tg").href = "https://t.me/" + CONFIG.telegram;
+document.getElementById("tt").href = "https://www.tiktok.com/@" + CONFIG.tiktok;
+document.getElementById("yt").href = CONFIG.youtube;
+
+/* Latest release info from GitHub (falls back silently to the static link) */
+var dlUrl = "https://github.com/" + CONFIG.owner + "/" + CONFIG.repo + "/releases/latest/download/" + CONFIG.apkName;
+(function loadRelease() {
+  var api = "https://api.github.com/repos/" + CONFIG.owner + "/" + CONFIG.repo + "/releases/latest";
+  fetch(api, { headers: { "Accept": "application/vnd.github+json" } })
+    .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(function (rel) {
+      var asset = (rel.assets || []).filter(function (a) { return a.name === CONFIG.apkName; })[0] ||
+                  (rel.assets || []).filter(function (a) { return /\.apk$/i.test(a.name); })[0];
+      document.getElementById("sVer").textContent = rel.tag_name || "—";
+      if (rel.published_at) {
+        var dt = new Date(rel.published_at);
+        document.getElementById("sDate").textContent = dt.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "2-digit" });
+      }
+      if (asset) {
+        dlUrl = asset.browser_download_url;
+        document.getElementById("dlBtn").href = dlUrl;
+        document.getElementById("sSize").textContent = (asset.size / 1048576).toFixed(1) + " MB";
+        document.getElementById("sDl").textContent = String(asset.download_count);
+      }
+    })
+    .catch(function () { /* keep the static link; stats stay as "—" */ });
+})();
+
+/* Copy / share link */
+document.getElementById("copyBtn").addEventListener("click", function () {
+  var btn = this, pageUrl = location.href.split("#")[0];
+  function done() { btn.textContent = T[lang].copied; setTimeout(function () { btn.textContent = T[lang].copy; }, 1800); }
+  if (navigator.share) {
+    navigator.share({ title: "Remedial Matrix", url: pageUrl }).catch(function () {});
+  } else if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(pageUrl).then(done).catch(function () {});
+  } else {
+    var ta = document.createElement("textarea"); ta.value = pageUrl; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch (e) {} document.body.removeChild(ta);
+  }
+});
+
+/* Optional screenshots: put screenshots/1.png ... 6.png next to index.html */
+(function loadShots() {
+  var box = document.getElementById("shots"), n = 0;
+  for (var i = 1; i <= 6; i++) (function (i) {
+    var img = new Image();
+    img.onload = function () { box.appendChild(img); n++; box.classList.add("show"); };
+    img.alt = "Screenshot " + i; img.loading = "lazy"; img.src = "screenshots/" + i + ".png";
+  })(i);
+  setTimeout(function () {
+    if (!n) { var h = box.previousElementSibling; if (h && h.tagName === "H2") h.style.display = "none"; }
+  }, 2500);
+})();
+
+applyLang();
+</script>
+</body>
+</html>
